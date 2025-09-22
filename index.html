@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureGuard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"> </head>
+
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="images/logo.jpg" alt="SecureGuard Logo" class="logo_img"> SecureGuard
+        </a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Safety, Our Priority</h1>
+            <a href="#contact" class="btn">Get Protected</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p class="text-justify">
+            Established in 2025 in Ghana, SecureGuard develops comprehensive security and consultancy service plans tailored to meet specific requirements of customers. This is accomplished by learning customers' exact objectives with regard to internal and external
+            requirements, thus ensuring that SecureGuard will provide quality services more consistently than any other service provider in the market. As one of the preferred suppliers of security equipment for various companies and a point of contact
+            to increase supply chain efficiency in West Africa, we are very proud of our reputation and always strive to maintain it. Supported by its own office in East Legon, Ghana, SecureGuard employs a team of professionals that follow through on
+            each and every transaction we manage. We aim to be the most reliable security company in the market with an inspired, people-driven and dedicated approach to serving our valued customers.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-card_guard">
+                    <div class="service-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="webp/img1.webp" alt="Guarding Image 1"></div>
+                            <div class="swiper-slide"><img src="webp/img2.webp" alt="Guarding Image 2"></div>
+                            <div class="swiper-slide"><img src="webp/img3.webp" alt="Guarding Image 3"></div>
+                            <div class="swiper-slide"><img src="webp/img4.webp" alt="Guarding Image 4"></div>
+                        </div>
+                    </div>
+                    <h3>Guarding</h3>
+                    <p>Highly trained guards for businesses and residential areas.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-card_guard">
+                    <div class="service-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="webp/cctv1.webp" alt="Professional Guarding Image 1"></div>
+                            <div class="swiper-slide"><img src="webp/cctv.webp" alt="Professional Guarding Image 3"></div>
+                        </div>
+                    </div>
+                    <h3>CCTV</h3>
+                    <p>Advanced CCTV solutions for 24/7 surveillance and peace of mind.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-card_guard">
+                    <div class="service-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="webp/vimg10.webp" alt="VIP Escort Image 1"></div>
+                            <div class="swiper-slide"><img src="webp/vimg11.webp" alt=" VIP Escort Image 2 "></div>
+                            <div class="swiper-slide "><img src="webp/vimg12.webp" alt="VIP Escort Image 3"></div>
+                        </div>
+                    </div>
+                    <h3>VIP Escort</h3>
+                    <p>Secure escort services for high-profile individuals.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-card_guard">
+                    <div class="service-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="webp/eimg6.webp" alt="Event Security Image 1"></div>
+                            <div class="swiper-slide"><img src="webp/eimg7.webp" alt="Event Security Image 2"></div>
+                            <div class="swiper-slide"><img src="webp/eimg8.webp" alt="Event Security Image 3"></div>
+                            <div class="swiper-slide"><img src="webp/eimg14.webp" alt="Event Security Image 4"></div>
+                            <div class="swiper-slide"><img src="webp/img16.webp" alt="Event Security Image 5"></div>
+                        </div>
+                    </div>
+                    <h3>Event Security</h3>
+                    <p>Professional security for gatherings, parties, and concerts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial">
+            <p>“SecureGuard gave us peace of mind at our event. Highly professional!”</p>
+            <p>- Client Name</p>
+        </div>
+        <div class="testimonial">
+            <p>“Reliable and trustworthy. I feel safe with their services.”</p>
+            <p>- Client Name</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="https://formspree.io/f/xeorjlqw" method="POST">
+            <input type="text" name="name" placeholder="Your Full Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Tell us about your security needs..."></textarea>
+            <button type="submit">Send</button>
+            <p id="form-status"></p>
+        </form>
+
+        <script>
+            const form = document.querySelector("form");
+            const status = document.querySelector("#form-status");
+
+            form.addEventListener("submit", async(e) => {
+                e.preventDefault();
+                let data = new FormData(form);
+                fetch(form.action, {
+                    method: form.method,
+                    body: data,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                }).then(response => {
+                    if (response.ok) {
+                        status.textContent = "✅ Message sent successfully!";
+                        form.reset();
+                    } else {
+                        status.textContent = "❌ Oops! Something went wrong.";
+                    }
+                }).catch(() => {
+                    status.textContent = "❌ Network error. Try again.";
+                });
+            });
+        </script>
+    </section>
+    <div>
+        <p class="text-center flex justify-center">Trusted security solutions for businesses and events.</p>
+    </div>
+    <!-- ...existing code... -->
+    </div>
+
+    <footer class="footer">
+
+        <p>© 2025 Sabre Guard Security. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
